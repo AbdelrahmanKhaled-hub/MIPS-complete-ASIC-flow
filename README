@@ -1,0 +1,13 @@
+This repository presents a full ASIC design flow for a MIPS processor, starting from RTL design and progressing through synthesis, place-and-route, and final physical verification using Synopsys IC Compiler II.
+
+The design includes a complete processor datapath and control unit, optimized for timing, area, and power efficiency.
+
+The ASIC flow covers:
+
+Logic synthesis and gate-level netlist generation
+Static Timing Analysis (STA)
+Floorplanning and place & route (P&R) using ICC2
+Clock Tree Synthesis (CTS)
+Physical verification (DRC/LVS)
+
+This project highlights key VLSI design challenges such as timing closure, routing congestion, and layout optimization, providing hands-on experience with industry-standard physical design flows.
